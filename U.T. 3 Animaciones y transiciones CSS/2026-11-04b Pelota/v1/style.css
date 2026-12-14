@@ -1,0 +1,60 @@
+:root{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*, *::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: green;
+    min-height: 100dvh;
+}
+
+.boton{
+    width: 100px;
+    aspect-ratio: 1;
+    background-image: url("button-850101_1280.png");
+    background-size: 100px;
+}
+
+.pelota{
+    width: 100px;
+    position: absolute;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-image: url(f1\ \(1\).jpg);
+    background-size: 100px;
+    animation: pelota 4s linear infinite;
+}
+
+.parada{
+    animation-play-state: paused;
+}
+
+@keyframes pelota {
+    0%{
+        top:10%;
+        left: 10%;
+        rotate: 1turn;
+    }
+    50%{
+        top:40%;
+        left:90%;
+        rotate: 2turn;
+    }
+    75%{
+        top:80%;
+        left: 40%;
+        rotate: 3turn;
+        background-image: url(17af0ba8-3686-436d-bfba-fdbbac7ce459.jpg);
+    }
+    100% {
+        top:10%;
+        left:10%;
+        rotate: 1turn;
+    }
+}

@@ -1,0 +1,26 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  --height: 90px;
+  --width: calc(900px /10);
+}
+
+*, *::after, *::before{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+.numero{
+  width: var(--width);
+  height: var(--height);
+  border: solid 2px green;
+  background-image: url(./unnamed.png);
+  background-repeat: no-repeat;
+  /* background-position-x: calc(var(--width) * -7); */
+  /* background-position-x: -810px; */
+}

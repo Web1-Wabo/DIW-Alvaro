@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+main{
+    flex: 1 1 0;
+    /* border: solid; */
+
+}
+
+svg.aguja{
+    /* border: solid 1px black; */
+    /*para centrar asi hay que poner las 3 propiedades*/
+    position: absolute;
+    margin: auto;
+    inset: 0;
+    width: 200px;
+    height: 25px;
+    animation: spin 1s linear infinite normal both;
+    transform-origin: center right;
+}
+
+@keyframes spin {
+    from{
+        transform: rotate(0turn);
+    }
+    to{
+        transform: rotate(1turn);
+    }   
+}
+
+svg.circle{
+    animation-name: move;
+    animation-delay: 5s;
+    animation-duration: 2s;
+    animation-fill-mode: both;
+    animation-direction: normal;
+    animation-timing-function: linear;
+    bottom: 100px;
+    position: absolute;
+}
+
+@keyframes move {
+    from{
+        left: 100px;
+    }
+    to{
+        left: 1000px;
+    }
+}

@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    background-color: salmon;
+}
+
+.message{
+    border: solid;
+    font-size: 2rem;
+    position: absolute;
+    width: 15ch;
+    text-align: center;
+    animation-name: movement, heart-beat;
+    animation-duration: 8s, 0.5s;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: normal, alternate;
+}
+
+@keyframes movement {
+    0%{
+        top: 10%;
+        left: 10%;
+    }
+    33%{
+        top: 20%;
+        left: 80%;
+    }
+    66%{
+        top: 80%;
+        left: 60%;
+    }
+    100%{
+        top:10%;
+        left: 10%;
+    }
+}
+
+@keyframes heart-beat {
+    from{scale: 1;}
+    to{scale: 1.5;}
+}

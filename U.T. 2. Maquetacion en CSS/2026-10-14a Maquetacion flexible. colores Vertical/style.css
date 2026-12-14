@@ -1,0 +1,41 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.rojo, .verde, .azul, .amarillo, .morado{
+    /* flex-grow: 1; */
+    flex: 1 0 0;
+}
+
+.rojo{
+  background-color: red;
+}
+
+.verde{
+  background-color: green;
+}
+
+.azul{
+  background-color: blue;
+}
+
+.amarillo{
+  background-color: yellow;
+}
+
+.morado{
+  background-color: blueviolet;
+}

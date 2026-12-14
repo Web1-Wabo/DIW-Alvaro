@@ -1,0 +1,49 @@
+:root{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 24px;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+}
+
+section{
+    border: solid;
+    height: 400px;
+    margin: 25px;
+    
+    display: flex;
+    flex-direction: row;
+    
+    /*Distribucion direccion principal*/
+    justify-content: space-evenly;
+    
+    /*Distribucion direccion secundaria*/
+    align-items: center;
+}
+
+article{
+    border: solid red;
+}
+
+article:first-child{
+    align-self: flex-start;
+}
+
+article:last-child{
+    align-self: flex-end;
+}
+
+article:nth-child(2){
+    align-self: flex-end;
+}
+
+article:nth-child(3){
+    align-self: baseline;
+}

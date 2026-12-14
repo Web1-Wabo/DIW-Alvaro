@@ -1,0 +1,76 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  --verde-mint-light:  #eaf4f4; 
+  --verde-pastel:      #cce3de; 
+  --verde-salvia-claro:#a4c3b2; 
+  --verde-menta-seco:  #7ba68e; 
+  --verde-jardina:     #6b9080; 
+  --verde-esmeralda:   #3a7d44; 
+  --verde-medio:       #2b5c37; 
+  --verde-bosque:      #1f4426; 
+  --verde-oscuro:      #142d19; 
+  --verde-profundo:    #0a160d;
+
+}
+
+*, *::before, *::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+header{
+  background-color: var(--verde-bosque);
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+nav{
+  background-color: var(--verde-esmeralda);
+  color: white;
+  
+}
+
+ul{
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+li{
+  background-color: var(--verde-salvia-claro);
+  color: var(--verde-profundo);
+  text-align: center;
+  
+  /* flex: 1 0 0; */
+  
+  flex-grow: 1; /*Como se reparte el espacio sobrante*/
+  /* flex-shrink: 0; */ /*cuando falta espacio como se quita a cada etiqueta*/
+  flex-basis: 0;  /*Es el grosor en la direccion principal. No hay que usar witdh o height (respectivamente)*/
+}
+
+main{
+  /*Del espacio sobrante en el padre que trozo me quedo yo*/
+  flex-grow: 1;
+  overflow-y: scroll;
+  /* background-image: url(https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS8g46st3RAHZ2wCDwsaIeQ_G1Cc528A2-qBylMf6X5P0AjMjc7wWJF61vnUh1pnvP2h9TxsHSnvtmejQJcQa562BE0bFuQ5wpd6e4IaQc2dKbQUkn4OXKqGSttfELnxvFLTW4w-S2n52Ta&s=19);
+  background-repeat: no-repeat;
+  background-size: cover; */
+}
+
+footer{
+  background-color: var(--verde-bosque);
+  color: white;
+  /* font-size: 1.5rem; */
+  text-align: center;
+}

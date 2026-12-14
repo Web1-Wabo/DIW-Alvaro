@@ -1,0 +1,42 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    display: grid;
+    place-items: center;
+}
+
+.person{
+    border: solid;
+    background-color: aquamarine;
+    width: 200px;
+    height: 300px;
+    position: relative;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRug7D932Wp1kkIyF0HiGSNbb8QCuPA5GIllyJEPAWVQ&s=10);
+    background-position: center;
+    background-size: cover;
+
+    &::before{
+        content: "";
+        position: absolute;
+    }
+
+    &::after{
+        content: "";
+        position: absolute;
+        border: solid;
+        width: 75%;
+        aspect-ratio: 1;
+        border-radius: 50%;
+    }
+}
+

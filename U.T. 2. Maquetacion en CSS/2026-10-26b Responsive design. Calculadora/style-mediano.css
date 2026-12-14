@@ -1,0 +1,14 @@
+@media screen and (min-width: 768px){
+    body{
+    display: grid;
+    grid-template-areas: 
+     "resultado resultado resultado resultado   resultado"
+     "seis      siete     ocho      nueve       cero"
+     "uno       dos       tres      cuatro      cinco"
+     "sumar     sumar     restar    multiplicar dividir"
+     "sumar     sumar     igual     igual       igual";
+
+     grid-template-columns: repeat(5, 1fr);
+     grid-template-rows: repeat(5, 1fr);
+    }
+}

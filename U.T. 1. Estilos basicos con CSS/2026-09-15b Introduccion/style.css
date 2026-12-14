@@ -1,0 +1,11 @@
+body{
+    background-color: aliceblue;
+    background-image: url(./images.png);
+}
+
+ul{
+    background-color: blue;
+    list-style-type: square;
+    list-style-position: inside;
+    list-style-image: url(images.jpeg);
+}

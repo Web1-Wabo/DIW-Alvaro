@@ -1,0 +1,63 @@
+:root{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*, *::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: green;
+    min-height: 100dvh;
+}
+
+.boton{
+    width: 100px;
+    aspect-ratio: 1;
+    background-image: url("button-850101_1280.png");
+    background-size: 100px;
+}
+
+.pelota{
+    width: 100px;
+    position: absolute;
+    aspect-ratio: 1;
+    background-image: url(b0af06a4c1a8e7a31ce379250130d26c-pelota-de-futbol-pentagono-silueta.webp);
+    background-size: 100px;
+    animation: pelota 4s linear infinite;
+}
+
+#tChkBoron{
+    display: none;
+}
+
+#tChkBoron:not(:checked) + .pelota{
+    animation-play-state: paused;
+}
+
+#tChkBoron:checked + .pelota{
+    animation-play-state: running;
+}
+
+
+@keyframes pelota {
+    0%{
+        top:10%;
+        left: 10%;
+    }
+    50%{
+        top:40%;
+        left:90%;
+    }
+    75%{
+        top:80%;
+        left: 40%;
+    }
+    100% {
+        top:10%;
+        left:10%;
+    }
+}

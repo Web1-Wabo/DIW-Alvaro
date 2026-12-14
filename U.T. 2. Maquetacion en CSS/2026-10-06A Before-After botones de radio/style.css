@@ -1,0 +1,72 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+}
+
+*, *::after, *::before{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+form{
+  border: solid;
+  padding: 50px;
+  /* background-image: url(./Sin\ título.jpeg); */
+}
+
+input[type=radio][name=bocadillo]{
+  /* accent-color: blue; -> esto es para poner color al radio */
+  appearance: none; /* -> para que no se vea el radio*/
+  border: solid 3px red;
+  width: 2rem;
+  height: 1rem;
+  border-radius: 2rem;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+
+}
+ 
+input[type=radio][name=bocadillo]::before{
+  content: "🔥";
+  position: absolute;
+  left: 1px;
+  transition-duration: 1s;
+  transition-timing-function: linear;
+  transition-property: left; /*Esto es para decir a que propiedad afecta la transicion*/
+  /* transition-delay: 1s; */
+} 
+
+input[type=radio][name=bocadillo]:checked::before{
+   content: "🔥";
+  position: absolute; 
+  left: calc(1rem - 1px);
+} 
+
+input[type=radio][name=bocadillo]:checked{
+  border-color: green;
+  transition-duration: 1s;
+}
+
+
+input[type=radio][name=bocadillo]:checked + label{
+  font-weight: bold;
+}
+
+/* 
+input[type=radio][name=bocadillo]:not(:checked)::before{
+  content: "🔥";
+  position: absolute;
+  left: 1px;  
+}
+
+input[type=radio][name=bocadillo]:checked::before{
+  content: "🔥";
+  position: absolute;
+  right: 1px;   
+}*/

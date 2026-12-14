@@ -1,0 +1,48 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  --color-anuncio: red;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+.anuncio{
+  background-color: var(--color-anuncio);
+  display: inline-block;
+  padding: 1rem;
+  position: fixed;
+  /* z-index: -1; */
+  right: 25px;
+  top: 50px;
+}
+
+.anuncio img{
+  width: 400px;
+}
+
+.cerrar-anuncio{
+  position: absolute;
+  right: 5px;
+  top:5px;
+}
+
+.anuncio-daw{
+  background-color: tomato;
+  display: inline-block;
+  width: 250px;
+  text-align: center;
+  text-wrap: balance;
+  position: relative;
+}
+
+.anuncio-daw img{
+  width: 200px;
+}

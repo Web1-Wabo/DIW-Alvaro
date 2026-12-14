@@ -1,0 +1,88 @@
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    --tamano-logo: 128px;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+    gap: 2rem;
+}
+
+.partido{
+    border-top: solid;
+    border-bottom: solid;
+    position: relative;
+    height: calc(var(--tamano-logo) + 2rem);
+    width: 25rem;
+    inset: 0;
+    margin: auto;
+    display: grid;
+    place-content: center;
+
+    &::before{
+        content: "";
+        position: absolute;
+        width: var(--tamano-logo);
+        height: var(--tamano-logo);
+        rotate: -25deg;
+    }
+
+    &::after{
+        content: attr(data-nombre-corto);
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        text-align: center;
+        align-content: center;
+        padding-left:  80%;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 1.5rem;
+    }
+}
+
+.partido-pp{
+    background-image: url(./images\ \(5\).jpg);
+    background-size: contain;
+    border-color: blue;
+
+    &::before{
+        background-image: url(./images\ \(1\).jpg);
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+}
+
+.partido-psoe{
+    background-image: url(./images.jpg);
+    background-size: contain;
+    border-color: red;
+
+    &::before{
+        background-image: url(./images\ \(2\).jpg );
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+}
+
+.partido-vox{
+    background-image: url(./images);
+    background-size: contain;
+    border-color: green;
+    color: green;
+
+    &::before{
+        background-image: url(./95405addb014c520e564a074fd92f57b.jpg );
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+}

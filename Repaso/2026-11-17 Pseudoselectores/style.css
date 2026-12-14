@@ -1,0 +1,54 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    display: grid;
+    place-content: center;
+    background-color: black;
+}
+
+.card{
+    color: gold;
+    border: solid gold 1px;
+    position: relative;
+    width: 30ch;
+    height: 15ch;
+    place-content: center;
+    background-color: black;
+    text-wrap: balance;
+    text-align: center;
+    border-radius: 1rem;
+
+    &::before{
+        content: attr(data-role); 
+        position: absolute;
+        background-color: rgb(255, 215, 0);
+        color: rgb(0, 0, 0);
+        padding: 0.2rem 0.5em;
+        top: -10%;
+        border-radius: 1em;
+        left: 50%;
+        translate: -50%;
+        width: max-content;
+    }
+
+    &::after{
+        content: attr(data-contact) ; 
+        position: absolute;
+        left: 0;
+        bottom:0;
+        font-size: 0.5em;
+        border-top: inherit;
+        width: inherit;
+    }
+}
+

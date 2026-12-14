@@ -1,0 +1,163 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-app{
+    background-color: green;
+}
+
+
+.nav-app{
+    display: none;
+}
+
+.main-app{
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-app section{
+    flex: 1 1 0;
+}
+
+.informatica{
+    background-color: aquamarine;
+}
+
+.sistemas{
+    background-color: darkgoldenrod;
+}
+
+.asir{
+    background-color: greenyellow;
+}
+
+.daw{
+    background-color: red;
+}
+
+.dam{
+    background-color: brown;
+}
+
+.texto-largo{
+    display: none;
+}
+
+.footer-app{
+    background-color: salmon;
+}
+
+.publicidad{
+    display: none;
+}
+
+@media screen and (width > 768px){ 
+    body{
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
+    }
+
+    .header-app{
+        grid-column: 2;
+    }
+
+    .nav-app{
+        display: unset;
+
+        ul{
+            background-color: yellow;
+            li{
+                border: 5px solid blue;
+            }
+        }
+    }
+
+    .main-app{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 2fr;
+
+        .informatica{
+            grid-column: 1 /span 4;
+        }
+
+        .sistemas{
+            grid-column: 1 /span 4;
+        }
+
+        .asir{
+            grid-column: 1 /span 4;
+        }
+    }
+
+    .publicidad{
+        display: unset;
+        writing-mode: vertical-rl;
+        background-color: orangered;
+        grid-row: 1 /span 4;
+        text-align: center;
+    }
+}
+
+@media screen and (width > 1280px){
+    body{
+        height: 100dvh;
+        grid-template-columns: auto auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
+    }
+    .header-app{
+        grid-column: 2 /span 3;
+    }
+
+    .nav-app{
+        display: flex;
+        grid-column: 2;
+        grid-row: 2 /span 2;
+        ul{
+            flex: 1 1 0;
+            display: flex;
+            flex-direction: column;
+            li{
+                flex: 1 1 0;
+            }
+        }
+    }
+
+    .main-app{
+        width: 100%;
+        overflow: hidden;
+        grid-row: 3;
+        section{
+            overflow-y: scroll;
+        }
+    }
+
+    .texto-largo{
+        display: unset;
+    }
+
+    .footer-app{
+        grid-column: 2 /span 3;
+        grid-row: 4;
+    }
+
+    .publicidad{
+        grid-column: 1;
+    }
+}

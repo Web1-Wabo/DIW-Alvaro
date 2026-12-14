@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    
+        <style>
+            :root{
+                font-size: 24px;
+            }
+
+            *, *::after, *::before{
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+            }
+
+            body{
+                min-height: 100dvh;
+                display: grid;
+                place-content: center;
+                /* background-image: url(./images.webp); */
+            }
+
+            .estrella{
+                border: solid 15px blue;
+                padding: 4rem;
+                position: relative;
+                display: inline-block;
+                display: grid;
+                place-content: center;
+                /* background-color: crimson; */
+            }
+
+            .estrella::after{
+                content: "";
+                position: absolute;
+                border: solid 15px blue;
+                inset: -15px;
+                /* padding: 4rem; */
+                rotate: 30deg;
+                
+            }
+
+            .estrella::before{
+                content: "";
+                position: absolute;
+                border: solid 15px blue;
+                inset: -15px;
+                /* padding: 4rem; */
+                rotate: 60deg;
+                /* background-color: dodgerblue; */
+            }
+
+            .estrella-pequena{
+                border: solid 15px rgb(215, 0, 255);
+                padding: 3rem;
+                position: relative;
+                display: inline-block;
+                display: grid;
+                place-content: center;
+
+            }
+
+            .estrella-pequena::after{
+                content: "";
+                position: absolute;
+                border: solid 15px rgb(235, 0, 255);
+                inset: -15px;
+                /* padding: 4rem; */
+                rotate: 30deg;
+                
+            }
+
+            .estrella-pequena::before{
+                content: "";
+                position: absolute;
+                border: solid 15px rgb(255, 0, 255);
+                inset: -15px;
+                /* padding: 4rem; */
+                rotate: 60deg;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="estrella">
+            <div class="estrella-pequena"></div>
+        </div>
+    </body>
+</html>

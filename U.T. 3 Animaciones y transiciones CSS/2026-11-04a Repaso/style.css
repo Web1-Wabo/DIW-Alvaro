@@ -1,0 +1,50 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+}
+
+.circulo{
+    width: 100px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    position: absolute;
+    animation: movimiento 5s linear infinite;
+}
+
+@keyframes movimiento {
+    0%{
+        top: 10%;
+        left: 10%;
+        background-color: blue;
+    }
+    25%{
+        top:10%;
+        left: 80%;
+        background-color: red;
+    }
+    50%{
+        top: 80%;
+        left: 80%;
+        background-color: blue;
+    }
+    75%{
+        top: 80%;
+        left: 10%;
+        background-color: red;
+    }
+    100%{
+        top:10%;
+        left: 10%;
+        background-color: blue;
+    }
+}

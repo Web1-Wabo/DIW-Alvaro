@@ -1,0 +1,110 @@
+:root{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  background-color: greenyellow;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.operadores, .numero{
+  font-size: 4rem;
+  color: white;
+  text-align: center;
+  align-content: center;
+  font-weight: bold;
+}
+
+.operadores{
+  background-color: orangered;
+}
+
+.numero{
+  background-color: lightsalmon;
+}
+
+.numero-siete{
+  grid-row: 2;
+}
+
+.numero-ocho{
+  grid-row: 2;
+  grid-column: 2;
+}
+
+.numero-nueve{
+  grid-row: 2;
+  grid-column: 3;
+}
+
+.suma{
+  grid-row: 2;
+  grid-column: 4;
+}
+
+.numero-cuatro{
+  grid-row: 3;
+}
+
+.numero-cinco{
+  grid-row: 3;
+  grid-column: 2;
+}
+
+.numero-seis{
+  grid-row: 3;
+  grid-column: 3;
+}
+
+.resta{
+  grid-row: 3;
+  grid-column: 4;
+}
+
+.numero-uno{
+  grid-row: 4;
+}
+
+.numero-dos{
+  grid-row: 4;
+  grid-column: 2;
+}
+
+.numero-tres{
+  grid-row: 4;
+  grid-column: 3;
+}
+
+.multiplicar{
+  grid-row: 4;
+  grid-column: 4;
+}
+
+.igual{
+  grid-row: 5;
+  grid-column: 2/span 2;
+}
+
+
+.resultado{
+  background-color: white;
+  grid-row: 1;
+  grid-column: span 4;
+  font-size: 4rem;
+  text-align: right;
+  align-content: center;
+  padding: 0.5rem;
+  font-weight: bold;
+}

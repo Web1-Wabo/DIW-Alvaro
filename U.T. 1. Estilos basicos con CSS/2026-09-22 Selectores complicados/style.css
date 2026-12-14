@@ -1,0 +1,66 @@
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+/*El asterisco representa todas las etiquetas*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body{
+    border: solid;
+    min-height: 100dvh;
+    background-color: antiquewhite;
+}
+
+/*Selectores de etiqueta*/
+h1{
+    background-color: black;
+    color: white;
+    padding: 0.5rem;
+}
+
+
+/*Selectores de identificador*/
+#parrafoUno{
+    color: gold;
+}
+
+
+/*Selectores de clase*/
+.parrafo-negrita{
+    font-weight: bold;
+}
+
+div p {
+    font-size: 1.5rem;
+}
+
+/*el mayor representa la relacion hijo*/
+div>p{
+    color: red;
+}
+
+/*El operador + representa al hermano siguiente o primer hermano ()*/
+#parrafoDos+p{
+    color: red;
+}
+
+/*Operador ~ representa a los hermanos siguientes(next siblings)*/
+#parrafoCinco ~ p{
+    color: aqua;
+}
+
+/*El operador corchete [] hace referencia a un atributo*/
+[disabled]{
+    color: transparent;
+}
+
+[data-inventado="si"]{
+    color: red
+}

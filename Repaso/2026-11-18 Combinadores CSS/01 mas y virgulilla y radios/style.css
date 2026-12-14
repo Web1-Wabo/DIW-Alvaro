@@ -1,0 +1,31 @@
+:root{
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+}
+
+input[type=radio], p{
+    display: none;
+}
+
+label{
+    color: slateblue;
+}
+
+
+label:has(+ input[type=radio]:checked){
+    text-decoration: underline;
+}
+
+input[type=radio]:checked + p{
+    display: block;
+}

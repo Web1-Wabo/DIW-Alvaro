@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            :root{
+                font-size: 16px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            *{
+                padding: 0;
+                margin: 0;
+                /*Hace que para determinar el tramaño de una caja se ignore el grosor del borde*/
+                box-sizing: border-box; 
+            }
+
+            body{
+                height: 100dvh;/*Alto del viewport*/
+                width: 100dvw;/*Ancho del viewport*/
+                background-color: lightcoral;
+                border: solid red 10px;
+            }
+            
+            p{
+                text-align: justify;
+                border: solid 10px gold;
+                /* border-top-color: red;
+                border-right-color: green;
+                border-bottom-color: blue;
+                border-left-color: gold; */
+                border-color: red green blue gold; /*Arriba, derecha,abajo, izquierda -> esto se aplica a
+                                                                                             todas las propiedades */
+                /*border-color: rebeccapurple brown; /*El primer color arriba y abajo*/
+                margin: 100px 50px;
+                padding: 20px 40px 80px 150px;
+                background-image: url(./pattern.png);
+                background-color: lightblue;
+                background-size: 256px;
+                color: lawngreen;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h1>Modelo cajas</h1>
+
+        <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et itaque dolorem 
+            repellat eos, aliquam quos excepturi voluptatum temporibus rerum quo harum 
+            magnam voluptate quas dicta fugiat nihil, dolorum cupiditate praesentium autem
+            tempore totam. Voluptates ut atque enim dolorem eaque a maiores nostrum 
+            optio fugiat ex, consectetur laborum esse tempora, praesentium error, fuga 
+            sunt explicabo nihil vel iste cupiditate beatae consequuntur! Asperiores 
+            reiciendis incidunt hic sapiente quisquam sit labore ipsam cupiditate, 
+            perspiciatis impedit dicta commodi tempora doloribus facilis excepturi, 
+            expedita exercitationem ab quo vero, voluptates corporis illum officia! 
+            Ipsum molestiae mollitia quas sit ducimus autem consequatur voluptas 
+            ratione, dolor, voluptatem doloribus
+        </p>
+    </body>
+</html>

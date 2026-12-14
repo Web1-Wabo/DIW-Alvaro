@@ -1,0 +1,56 @@
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.texto{
+    background-color: black;
+    color: gold;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 28px;
+    padding: 50px 70px;
+    position: relative;
+    border: red solid 20px;
+
+    &::after{
+        content: attr(data-novedades);
+        position: absolute;
+        background-color: red;
+        width: fit-content;
+        height: fit-content;
+        font-size: 1rem;
+        margin: auto;
+        inset: 0;
+        left: 45%;
+        bottom: 65%;
+        padding: 5px;
+    }
+
+    &::before{
+        content: "";
+        position: absolute;
+        height: 120px;
+        width: 130px;
+        border-left: solid 40px gold;
+        border-right: solid 40px gold;  
+        margin: auto;
+        inset: 0;
+        padding-left: 20rem;
+        /* padding-right: 6rem;   */
+    }
+}
+

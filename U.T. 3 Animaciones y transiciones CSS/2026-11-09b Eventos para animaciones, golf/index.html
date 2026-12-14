@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module">
+        const nSvg = document.querySelector("svg.palo");
+        const nSvgpelota = document.querySelector("svg.circle");
+
+         nSvg.addEventListener("animationend", _ =>{
+            nSvgpelota.style.animationPlayState = "running"
+        })
+
+        nSvgpelota.addEventListener("animationend", _ =>{
+            nSvgpelota.style.display = "none";
+        })
+
+
+        
+    </script>
+</head>
+<body>
+    <main>
+        <svg class="palo" width="40" height="200">
+            <rect x="10" y="10" width="20" height="400" rx="10" ry="10" fill="yellow"/>
+        </svg>
+
+        <svg class="circle" width="30" heigth="30" viewBox="0 0 200 200" xmlns="http://w3.org">
+            <circle cx="100" cy="100" r="80" fill="#FFFFFF" stroke="2f2452" stroke-width="3"></circle>
+        </svg>
+
+        <svg class="hoyo" width="50" height="50">
+            <rect x="10" y="10" width="50" height="50" rx="10" ry="10" fill="black"/>
+        </svg>
+    </main>
+</body>
+</html>

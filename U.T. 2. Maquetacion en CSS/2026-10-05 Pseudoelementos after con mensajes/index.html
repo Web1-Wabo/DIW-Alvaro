@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            :root{
+                font-size: 24px;
+            }
+
+            *, *::after{
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+            }
+
+            body{
+                height: 100dvh;
+                /* display: grid;
+                place-content: center; */
+            }
+
+            .boton-mensajes{
+                position: relative;
+                background-color: grey;
+                padding: 0.5rem 1rem;
+                border-radius: 2rem;
+                display: inline;
+            }
+
+            .boton-mensajes::after{
+                content: attr(data-mensajes);
+                position: absolute;
+                top: -1rem;
+                right: -1rem;
+                background-color: red;
+                 /*Estudiar todo esto*/
+                color: white;
+                border-radius: 50%;
+                min-width: 1.5rem;
+                min-height: 1.5rem;
+                aspect-ratio: 1;
+                padding: 0.25rem;
+                display: inline-grid;
+                place-content: center;
+            }
+        </style>
+
+        <script type="module">
+            
+            
+            let contadorMensjes = 0;
+            /*Ejecuta indefinidamente una funcion
+            el primer argumento es la funcion, el segundo argumentos son
+            los milisegundos entre ejecuciones*/
+            // setInterval(function incrementarMensaje(){
+            //     const nDiv = document.getElementById("eDivMensajes")
+
+            //     nDiv.setAttribute("data-mensajes", contadorMensjes)
+            //     contadorMensjes += contadorMensjes+1;
+
+            // },1000);
+            const nDiv = document.getElementById("eDivMensajes")
+
+            setInterval(()=>
+                nDiv.setAttribute("data-mensajes", contadorMensjes += 1)
+            ,1000);
+        </script>
+    </head>
+    <body>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita, animi.</p>
+        <p>Laudantium vitae corrupti natus a eos nam dolore mollitia deserunt?</p>
+        <p>Non architecto quia ad fugiat nostrum corporis in, voluptatum magnam?</p>
+        <p>Nihil deleniti magnam modi assumenda dolore quis velit optio soluta.</p>
+        <p>Harum unde nesciunt ullam quas omnis. Nihil voluptatibus illo excepturi?</p>
+        <p>Numquam perspiciatis architecto vel dolor quibusdam, magnam doloribus impedit sed.</p>
+        <p>Modi laborum sunt optio voluptas esse nostrum aspernatur distinctio dolore.</p>
+        <p>Sed dolore quae molestias veritatis minima dolor corrupti voluptatibus magni!</p>
+        <p>Inventore debitis, voluptatem illum veniam nostrum asperiores vero nemo iste.</p>
+        <p>A iste impedit quos, optio voluptatibus blanditiis labore. Perspiciatis, illo.</p>
+        <div id="eDivMensajes" data-mensajes="0" class="boton-mensajes">Ver mensaje</div>
+        
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita, animi.</p>
+        <p>Laudantium vitae corrupti natus a eos nam dolore mollitia deserunt?</p>
+        <p>Non architecto quia ad fugiat nostrum corporis in, voluptatum magnam?</p>
+        <p>Nihil deleniti magnam modi assumenda dolore quis velit optio soluta.</p>
+        <p>Harum unde nesciunt ullam quas omnis. Nihil voluptatibus illo excepturi?</p>
+        <p>Numquam perspiciatis architecto vel dolor quibusdam, magnam doloribus impedit sed.</p>
+        <p>Modi laborum sunt optio voluptas esse nostrum aspernatur distinctio dolore.</p>
+        <p>Sed dolore quae molestias veritatis minima dolor corrupti voluptatibus magni!</p>
+        <p>Inventore debitis, voluptatem illum veniam nostrum asperiores vero nemo iste.</p>
+        <p>A iste impedit quos, optio voluptatibus blanditiis labore. Perspiciatis, illo.</p>
+    </body>
+</html>

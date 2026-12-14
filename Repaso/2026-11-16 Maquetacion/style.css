@@ -1,0 +1,136 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    --color-encabezado: magenta;
+    --color-nav: red;
+    --color-main: green;
+    --color-aside: blue;
+    --color-footer: cyan;
+
+
+}
+
+*, *::before, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    background-color: var(--color-encabezado);
+    order: 2;
+}
+
+.menu{
+    background-color: var(--color-nav);
+    order: 3;
+}
+
+.main-app{
+    background-color: var(--color-main);
+    order: 4;
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.alumno-1{
+    background-color: cadetblue;
+    flex: 1 1 0;
+}
+.alumno-2{
+    background-color: darkgreen;
+    flex: 1 1 0;
+
+}
+.alumno-3{
+    background-color: darkcyan;
+    flex: 1 1 0;
+
+}
+.alumno-4{
+    background-color: fuchsia;
+    flex: 1 1 0;
+
+}
+.alumno-5{
+    background-color: blueviolet;
+    flex: 1 1 0;
+
+}
+
+
+
+.lateral-izq, .lateral-der{
+    background-color: var(--color-aside);
+    order: 1;
+    display: none;
+}
+
+.lateral-der{
+    order: 6;
+}
+
+.footer-app{
+    background-color: var(--color-footer);
+    order: 5;
+}
+
+
+
+/*Tablet*/
+@media screen and (width >= 768px) {
+    body{
+        height: 100dvh;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
+    }
+
+    .lateral-izq{
+        display: block;
+        grid-column: 1 /span 2;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        /* justify-content: space-around; */
+    }
+
+    li{
+        flex: 1 1 0;
+        align-content: center;
+    }
+
+    .alumno{
+        overflow-y: scroll;
+    }
+
+    .header, .footer-app{
+        grid-column: 1 / span 2;
+    }
+
+
+
+}
+
+/*Monitor*/
+@media screen and (width >= 1280px) {
+    body{
+        height: 100dvh;
+    }
+    .main-app{
+        overflow-y: scroll;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+}

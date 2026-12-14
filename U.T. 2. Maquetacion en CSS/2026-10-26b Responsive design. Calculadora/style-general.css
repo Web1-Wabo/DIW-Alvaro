@@ -1,0 +1,122 @@
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+*, *::before, *::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    background-color: lawngreen;
+    display: grid;
+    grid-template-areas: 
+     "resultado resultado resultado resultado"
+     "siete     ocho      nueve     restar"
+     "cuatro    cinco     seis      sumar"
+     "uno       dos       tres      multiplicar"
+     "cero      igual     igual     dividir";
+
+     grid-template-columns: repeat(4, 1fr);
+     grid-template-rows: repeat(5, 1fr);
+     gap: 0.5rem;
+     padding: 0.5rem;
+     color: white;
+     font-size: 3rem;
+     font-weight: bold;
+     text-align: center;
+}
+
+.numero{
+    background-color: lightsalmon;
+    align-content: center;
+}
+
+.numero::before{
+    content: attr(data-numero);
+}
+
+
+.operador{
+    background-color: orangered;
+    align-content: center;
+}
+
+.operador::before{
+    content: attr(data-operador);
+}
+
+.resultado{
+    background-color: white;
+    align-content: center;
+    text-align: right;
+    color: black;
+    padding: 1rem;
+}
+
+.resultado{
+    grid-area: resultado;
+}
+
+.cero{
+    grid-area: cero;
+}
+
+.uno{
+    grid-area: uno;
+}
+
+.dos{
+    grid-area: dos;
+}
+
+.tres{
+    grid-area: tres;
+}
+
+.cuatro{
+    grid-area: cuatro;
+}
+
+.cinco{
+    grid-area: cinco;
+}
+
+.seis{
+    grid-area: seis;
+}
+
+.siete{
+    grid-area: siete;
+}
+
+.ocho{
+    grid-area: ocho;
+}
+
+.nueve{
+    grid-area:nueve;
+}
+
+.mas{
+    grid-area: sumar;
+}
+
+.menos{
+    grid-area: restar;
+}
+
+.multiplicar{
+    grid-area: multiplicar;
+}
+
+.dividir{
+    grid-area: dividir;
+}
+
+.igual{
+    grid-area: igual;
+}

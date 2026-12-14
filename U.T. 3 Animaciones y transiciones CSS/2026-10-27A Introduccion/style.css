@@ -1,0 +1,194 @@
+:root{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*, *::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+
+
+.cuadrado-azul{
+    background-color: blue;
+    aspect-ratio: 1;
+    width: 150px;
+    position: absolute;
+    animation-name: movimientoCuadradoAzul;
+    animation-duration: 4ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+}
+
+
+@keyframes movimientoCuadradoAzul {
+    from{
+        left: 100px;
+        top:50px
+    }
+    to{
+        left: 1150px;
+        top: 700px;
+    }
+}
+
+.cuadrado-amarillo{
+    background-color: yellow;
+    aspect-ratio: 1;
+    width: 100px;
+    position: absolute;
+    animation-name: movimientoCuadradoAzul, cambio-color;
+    animation-duration: 4000ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+    rotate: 45deg;
+    z-index: -1;
+}
+
+@keyframes cambio-color {
+    from{
+        background-color: blueviolet;
+    }
+    to{
+        background-color: azure;
+    }
+}
+
+.circulo{
+    background-color: red;
+    width: 100px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    position: absolute;
+    animation-name: movimiento-circulo-rojo;
+    animation-duration: 4ms;
+    animation-iteration-count: infinite;
+    animation-play-state: initial;
+    animation-timing-function: linear;
+
+}
+
+@keyframes movimiento-circulo-rojo {
+    0%{
+        left: 10%;
+        top: 10%;
+    }
+    25%{
+        right: 90%;
+        top: 10%;
+    }
+    50%{
+        left: 90%;
+        top: 90%;
+    }
+    75%{
+        left: 10%;
+        top: 90%;
+    }
+    100%{
+        left: 10%;
+        top: 10%;
+    }
+}
+
+
+
+
+.rojo{
+    background-color: red;
+    aspect-ratio: 1;
+    width: 150px;
+    position: absolute;
+    animation-name: movimientoCuadradoRojo;
+    animation-duration: 4ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+}
+
+.verde{
+    background-color: green;
+    aspect-ratio: 1;
+    width: 150px;
+    position: absolute;
+    animation-name: movimientoCuadradoVerde;
+    animation-duration: 4ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+}
+
+@keyframes movimientoCuadradoRojo {
+    from{
+        left: 200px;
+        top:160px
+    }
+    to{
+        left: 1220px;
+        top: 810px;
+    }
+}
+
+@keyframes movimientoCuadradoVerde {
+    from{
+        left: 0px;
+        top: 0px
+    }
+    to{
+        left: 1000px;
+        top: 610px;
+    }
+}
+
+@keyframes movimientoCuadradoVerde {
+    from{
+        left: 0px;
+        top: 0px
+    }
+    to{
+        left: 1000px;
+        top: 610px;
+    }
+}
+
+
+@keyframes movimientoCuadradoNaranja {
+    from{
+        left: 500px;
+        top: 0px
+    }
+    to{
+        left: 1200px;
+        top: 610px;
+    }
+}
+
+.narnaja{
+    background-color: orangered;
+    aspect-ratio: 1;
+    width: 150px;
+    position: absolute;
+    animation-name: movimientoCuadradoNaranja;
+    animation-duration: 4ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+}

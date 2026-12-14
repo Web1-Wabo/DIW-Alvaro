@@ -1,0 +1,68 @@
+*, *::after, *::before{
+    
+    margin: 0;
+    padding: 0;
+    
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    display: grid;
+    place-items: center;
+    place-content: center;
+}
+
+.running{
+    animation-play-state: running !important;
+    display: block !important;
+}
+
+.spinner{
+    display: none;
+    width: 300px;
+    aspect-ratio: 1;
+    border-top: solid red 20px;
+    border-radius: 50%;
+    animation: spin 2000ms linear infinite;
+    animation-play-state: paused;
+
+    &::before{
+        content: "";
+        display: inline-block;
+        position: absolute;
+        width: 200px;
+        aspect-ratio: 1;
+        border-top: solid 20px green;
+        border-radius: inherit;
+        animation: inherit;
+        animation-direction: reverse;
+        animation-duration: 1000ms;
+        inset: 0;
+        margin: auto;
+    }
+
+    &::after{
+        content: "";
+        display: inline-block;
+        position: absolute;
+        width: 100px;
+        aspect-ratio: 1;
+        border-top: solid 20px blue;
+        border-radius: inherit;
+        animation: spin 1000ms linear infinite;
+        
+        animation-play-state: paused;
+        inset: 0;
+        margin: auto;
+    }
+}
+
+@keyframes spin {
+    from{
+        rotate: 0turn;
+    }
+    to{
+        rotate: 1turn;
+    }
+}

@@ -1,0 +1,75 @@
+:root{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: grid;
+    grid-template-areas: 
+        "rojo      azul      azul"
+        "amarillo  amarillo  amarillo"  
+        "gris      verde     marron"
+        "naranja   verde     marron"
+        "naranja   negro     oliva"
+        "cian      cian      cian"
+    ;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr 1fr 1fr 1fr 2fr;
+}
+
+.rojo{
+    background-color: red;
+    grid-area: rojo;
+}
+
+.azul{
+    background-color: blue;
+    grid-area: azul;
+}
+
+.amarillo{
+    background-color: yellow;
+    grid-area: amarillo;
+}
+
+.gris{
+    background-color: gray;
+    grid-area: gris;
+}
+
+.verde{
+    background-color: green;
+    grid-area: verde;
+}
+
+.marron{
+    background-color: brown;
+    grid-area: marron;
+}
+
+.naranja{
+    background-color: orangered;
+    grid-area: naranja;
+}
+
+.negro{
+    background-color: black;
+    grid-area: negro;
+}
+
+.oliva{
+    background-color: olive;
+    grid-area: oliva;
+}
+
+.cian{
+    background-color: cyan;
+    grid-area: cian;
+}

@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    background-color: green;
+}
+
+svg.palo{
+    position: absolute;
+    animation: movimiento-palo 1s linear normal both;
+}
+
+@keyframes movimiento-palo {
+    from{
+        rotate: 40deg;
+        left: 20px;
+    }
+    to{
+        rotate: 0deg;
+        left: 20px;
+    }
+}
+
+svg.circle{
+    position: absolute;
+    animation: pelota 4s linear  both;
+    animation-play-state: paused;
+}
+
+@keyframes pelota {
+    from{
+        top: 180px;
+        left: 55px;
+    }
+    to{
+        top: 180px;
+        left: 700px;
+    }
+}
+
+svg.hoyo{
+    position: absolute;
+    animation: hoyo 1s both;
+}
+
+@keyframes hoyo {
+    from{
+        top: 180px;
+        left: 700px;
+    }
+    to{
+        top: 180px;
+        left: 700px;
+    }
+}

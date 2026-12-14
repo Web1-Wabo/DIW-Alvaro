@@ -1,0 +1,121 @@
+:root{
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+    --blue-100: #badbe6;
+    --blue-500: #5050d3;
+    --blue-950:darkblue;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*extrasmall o mobile*/
+/*mobile firts*/
+
+.header-app{
+    background-color: var(--blue-950);
+    color: white;
+    display: flex;
+    padding: 0.5rem;
+    justify-content: center;
+    align-items: center;
+
+    .title{
+        flex:1 0 0;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .menu-buttom{
+        border: solid red 1px;
+    }
+
+    .login-button{
+        background-color: transparent;
+        color: var(--blue-950);
+        border: none;
+        
+        
+        &::before{
+            content:attr(data-shortname);
+            display: inline-block;
+            /* width: 100px; */
+            background-color: white;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            padding: 0.5rem;
+        }
+    }
+}
+
+.main-app{
+    background-color: var(--blue-100);
+    flex:1 0 0;
+
+}
+
+.footer-app{
+    background-color: var(--blue-950)
+}
+
+aside{
+    display: none;
+}
+
+/*medium o tableta*/
+@media screen and (width >= 768px){
+    .header-app .login-button::before{
+        content: attr(data-longname);
+        border-radius: 1rem;
+        aspect-ratio: auto;
+    }
+
+} 
+/*large o monitor*/
+@media screen and (width >= 1280px){
+    body{
+        display: grid;
+        grid-template-areas: 
+            "aside cabeza aside-r"
+            "aside cuerpo aside-r"
+            "aside footer aside-r"
+        ;
+
+        grid-template-columns: 1fr 5fr 1fr;
+        grid-template-rows: auto 1fr auto;
+    }
+
+    aside{
+        display: block;
+    }
+
+    .ads-left{
+        grid-area: aside;
+    }
+
+    .ads-right{
+        grid-area: aside-r;
+    }
+    
+    header{
+        grid-area: cabeza;
+    }
+    main {
+        grid-area: cuerpo;
+    }
+
+    footer{
+        grid-area: footer;
+    }
+
+
+} 

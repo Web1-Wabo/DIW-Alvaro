@@ -1,0 +1,21 @@
+body{
+    background-color: #ff7300;
+}
+
+h1{
+    background-color: black;
+    color: goldenrod;
+}
+
+ol{
+    list-style-type: upper-roman;
+}
+
+#parrafo2{
+    color:red;
+}
+
+.primeros{
+    color: chocolate !important;
+    text-decoration: underline;
+}
